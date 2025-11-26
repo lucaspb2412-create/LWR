@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TechStore - Soluções em Tecnologia</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f3f4f6; }
+    header { background: #1f2937; color: #fff; padding: 30px; text-align: center; }
+    main { max-width: 900px; margin: auto; padding: 20px; }
+    .product { background: #fff; padding: 20px; margin-bottom: 20px; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.15); }
+    .product h2 { margin: 0 0 10px 0; color: #111827; }
+    .price { font-size: 1.2rem; font-weight: bold; color: #059669; margin: 10px 0; }
+    .btn { display: inline-block; background: #2563eb; color: #fff; padding: 10px 20px; border-radius: 6px; text-decoration: none; font-weight: bold; }
+    .btn:hover { background: #1d4ed8; }
+    footer { text-align: center; padding: 20px; background: #1f2937; color: #fff; margin-top: 40px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>TechStore</h1>
+    <p>As melhores tecnologias, pelos melhores preços.</p>
+  </header>
+
+  <main>
+    <div class="product">
+      <h2>Notebook Dell Inspiron i5 11ª Geração</h2>
+      <p class="desc">Ideal para trabalho, estudos e tarefas do dia a dia. Equipado com SSD, oferece rapidez e performance.</p>
+      <p class="price">R$ 3.499,00</p>
+      <a href="#" class="btn">Comprar Agora</a>
+    </div>
+
+    <div class="product">
+      <h2>Headset Gamer HyperX Cloud II</h2>
+      <p class="desc">Headset com som surround 7.1, microfone de alta qualidade e almofadas super confortáveis.</p>
+      <p class="price">R$ 499,00</p>
+      <a href="#" class="btn">Comprar Agora</a>
+    </div>
+
+    <div class="product">
+      <h2>Monitor LG Ultrawide 29''</h2>
+      <p class="desc">Tela ultrawide ideal para produtividade e multitarefas. Excelente qualidade de imagem.</p>
+      <p class="price">R$ 1.299,00</p>
+      <a href="#" class="btn">Comprar Agora</a>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 - TechStore - Tecnologia ao seu alcance</p>
+  </footer>
+</body>
+</html>
